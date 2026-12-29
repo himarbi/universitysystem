@@ -1,0 +1,15 @@
+# Local configuration and environment
+.env
+.env.*
+!.env.example
+
+# Local database exports and runtime files
+*.sql.bak
+*.sql.gz
+*.log
+
+# Uploaded user content; keep only the default avatar assets
+/uploads/*
+!/uploads/avatars/
+/uploads/avatars/*
+!/uploads/avatars/*.svg
