@@ -23,7 +23,7 @@ A PHP and MySQL university website and management portal. It brings public unive
 
 ## Project Overview
 
-The Ciribey University Portal provides a public-facing site for university information alongside a protected management area. Public pages display news, admissions information, and searchable faculty and department directories. Authorized users manage site content, academic records, and accounts according to their assigned permissions and organizational scope.
+The Ciribey University Portal provides a public-facing site for university information alongside a protected management area. Public pages display news, admissions information, and searchable faculty and department directories. Authorized users manage site content, academic structure, and accounts according to their assigned permissions and organizational scope.
 
 The project addresses the need to keep university information and administrative workflows in one database-backed application, while limiting management access to authorized users.
 
@@ -42,7 +42,7 @@ The project addresses the need to keep university information and administrative
 - **Managed accounts:** Public self-registration is disabled. Authorized staff manage accounts; privileged invitations use one-time links that expire after 48 hours.
 - **Role-aware dashboard:** Manage site content, users, settings, faculties, departments, and courses where permissions allow. Faculty and department assignments limit access for scoped academic roles.
 - **Academic records:** Create and manage courses, assign lecturers, and maintain student, lecturer, and staff profiles.
-- **Identifiers and status:** Generate University IDs and faculty, department, and course codes; records support active/inactive status where applicable.
+- **Identifiers:** University IDs and faculty, department, and course codes are unique within the database.
 - **Security controls:** Password hashing, prepared database statements, CSRF form tokens, escaped output, login-failure throttling, and session expiry after five minutes of inactivity.
 
 > **Development limitation:** Password-reset links are simulated on the local server, and activation links must be shared privately. Email delivery is not configured. Do not deploy the default database credentials to a public server.
